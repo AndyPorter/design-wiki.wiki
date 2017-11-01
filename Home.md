@@ -7,3 +7,6 @@ this is the hmmm LR design wiki notes thingy
 
 ### whats it about
 were gonna collect a list of all the things we want to publish
+
+
+[who we are](who we are)
